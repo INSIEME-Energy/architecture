@@ -22,13 +22,13 @@ export default withMermaid(defineConfig({
   lang: "en-GB",
   head: [
     ["link", { rel: "icon", href: "/architecture/figures/favicon.svg" }],
-  ],
-  [
-    "script",
-    {
-      async: "",
-      src: "https://scripts.simpleanalyticscdn.com/latest.js",
-    },
+    [
+      "script",
+      {
+        async: "",
+        src: "https://scripts.simpleanalyticscdn.com/latest.js",
+      },
+    ],
   ],
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
