@@ -75,7 +75,7 @@ EITS is built around a **scenario-driven orchestration** pattern, where the **SU
 
 #### Component Descriptions
 
-- **CEEDS Integration Under Test (SUT)**: The implementation being validated (vendor platform, DSO connector, gateway, service backend).
+- **CEEDS Integration Under Test (SUT)**: The implementation being validated (vendor platform, DSO connector, gateway, service backend). See [Testing a Region Connector](./region-connector-testing.md).
 - **S6 Test Orchestrator**: Coordinates scenario execution, triggers sandbox provisioning, drives steps, and controls sequencing and timing.
 - **S6 Test Harness**: Simulates/implements the counterpart role(s) needed for scenarios and performs assertions on expected behaviour.
 - **S6 Sandbox Manager**: Provisions sandbox datasets, endpoints, and access contexts; pins semantics and versions (EVH/ERDR/IAM).
